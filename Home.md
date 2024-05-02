@@ -1,1 +1,1 @@
-Welcome to the Project2.GoNuts wiki!
+Welcome to the Project2.GhostMaze wiki!
