@@ -5,7 +5,7 @@ The project has reached a significant stage of completion, aligning closely with
 
 _State of Completion:_
 The core functionalities outlined in the design document have been successfully implemented and tested. These include:
-* Ghost Movement: The ghost AI has been developed to dynamically chase the player within the maze, adding an * element of challenge and excitement.
+* Ghost Movement: The ghost AI has been developed to dynamically chase the player within the maze, adding an element of challenge and excitement.
 * Player Controls: Players can navigate through the maze using intuitive controls, enhancing the overall gaming experience.
 * Maze Generation: The maze generation algorithm ensures each playthrough offers a unique and engaging environment.
 * Scoring System: A scoring mechanism has been integrated, allowing players to track their performance and compete for high scores.
