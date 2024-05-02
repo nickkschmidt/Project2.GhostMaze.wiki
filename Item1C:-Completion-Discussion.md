@@ -19,5 +19,5 @@ _Changes from the Approved Design Document:_
 While the project largely adheres to the initial design document, there have been a few notable changes and enhancements:
 
 * Additional Features: Some features were added during the development phase to enrich gameplay and improve overall immersion.
-* Refined Mechanics: Certain mechanics underwent refinement based on iterative testing and user feedback, ensuring optimal balance and enjoyment.
+* Refined Mechanics: Certain mechanics underwent refinement based on interactive testing, ensuring optimal balance and enjoyment.
 * Bug Fixes and Optimization: Several bugs were identified and addressed throughout development, alongside performance optimization efforts to enhance the game's stability and responsiveness.
