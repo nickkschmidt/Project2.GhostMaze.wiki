@@ -11,8 +11,8 @@ This is a screenshot of the Toast that appears when the player tries to move int
 Here is a screenshot showing the updated score as the pacman character moves throughout the maze:
 ![progressscreen](https://github.com/nickkschmidt/Project2.GhostMaze/assets/152237479/8438e660-0070-4082-a59e-c05b790e82b9)
 
-This is a view of the score screen that appears when all of the pellets have been eaten:
+This is a view of the score screen that appears when all of the pellets have been eaten. A 'Reset' button is present that allows the user to return to the game screen and reset the positions of the player, ghosts, and pellets:
 ![scorescreen](https://github.com/nickkschmidt/Project2.GhostMaze/assets/152237479/7e8d776c-f9c3-4cb9-ad3c-8505462d9952)
 
-Here is a screenshot of the original first screen that is displayed after the 'Reset' button has been pressed from the score screen:
+Here is a screenshot of the original first screen that is displayed after the 'Reset' button has been pressed from the score screen. The score is reset and the ghosts are placed in random positions in the maze:
 ![resetscreen](https://github.com/nickkschmidt/Project2.GhostMaze/assets/152237479/fe189576-dcf9-454b-b563-0b63b1c49b35)
