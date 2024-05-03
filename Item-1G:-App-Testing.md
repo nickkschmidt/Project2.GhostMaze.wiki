@@ -1,3 +1,4 @@
-Here is the first screen you see when opening the app. There are 4 buttons used to control the Pacman figure, down, left, right, and up:
+Here is the first screen you see when opening the app. There are 4 buttons used to control the Pacman figure, down, left, right, and up. The ghost characters are each placed at a random coordinate within the maze, and the Pacman character is always placed at coordinate 1.1, in the top left corner of the maze. There is a score text that updates each time the player moves, all of the ghosts move when the player moves, and both the ghosts and player obey collision rules with the walls of the maze. The pellets are placed throughout the maze. When the player moves over a coordinate that contains a pellet, the pellet disappears. The goal is to collect all of the pellets in as little moves as possible. Screenshot 1: 
 
 ![Appscreen1](https://github.com/nickkschmidt/Project2.GhostMaze/assets/152237479/fa0f3507-5a6d-4bac-8bff-18a9de74f303)
+
