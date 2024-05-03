@@ -4,7 +4,7 @@ Nick
  - Concept Summary
  - Background
  - Application Cost and Projected Audience
- - Detailed Design
+ - Detailed Design 
 
 Kunal
  - Related Work
