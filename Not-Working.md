@@ -18,3 +18,5 @@ The last portion of our project that isn't working is the generation of the HTML
 ![javadocerror2](https://github.com/nickkschmidt/Project2.GhostMaze/assets/152237479/01781e67-2447-44ae-9552-75832f3bfefb)
 ![javadocerror](https://github.com/nickkschmidt/Project2.GhostMaze/assets/152237479/7d12bacf-be97-41d1-bf13-92904bf9d22c)
 
+
+The rest of the application is working as intended. There are a few features that we would've liked to add, such as a welcome screen, but we did not have enough time to implement these extra things. All in all, the app works, but there are a few features that need to be refined.
